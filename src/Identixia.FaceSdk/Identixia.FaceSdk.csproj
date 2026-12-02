@@ -4,16 +4,14 @@
     <RootNamespace>Identixia.FaceSdk</RootNamespace>
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
-    <Version>1.3.0-beta.2</Version>
+    <Version>1.3.0-beta.3</Version>
     <Authors>Identixia</Authors>
     <PackageId>Identixia.FaceSdk</PackageId>
-    <Description>Face LX 1.3.0-beta.2 bindings for .NET MAUI</Description>
+    <Description>Face LX 1.3.0-beta.3 thin bindings for .NET MAUI (Maven bridge AAR + SPM iOS)</Description>
   </PropertyGroup>
   <ItemGroup Condition="$(TargetFramework.StartsWith('net8.0-android'))">
     <PackageReference Include="Xamarin.AndroidX.AppCompat" Version="1.6.1.7" />
-    <!-- Published Face LX engine + thin JNI bridge (FaceSdkMauiBridge). -->
-    <AndroidLibrary Include="..\..\artifacts\facesdk-engine-1.3.0.aar"
-                    Condition="Exists('..\..\artifacts\facesdk-engine-1.3.0.aar')" />
+    <!-- Thin JNI bridge (depends on facesdk-engine via Maven when built). Host app must resolve GitHub Packages. -->
     <AndroidLibrary Include="..\..\artifacts\identixia-facesdk-maui-bridge.aar"
                     Condition="Exists('..\..\artifacts\identixia-facesdk-maui-bridge.aar')" />
   </ItemGroup>
