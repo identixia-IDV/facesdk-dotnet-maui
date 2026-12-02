@@ -1,13 +1,11 @@
 #if ANDROID
 using System.Text.Json;
-using Android.Runtime;
+using Com.Identixia.Facesdk.Maui;
 
 namespace Identixia.FaceSdk;
 
 public static partial class IdentixiaFaceSdk
 {
-    const string BridgeClass = "com.identixia.facesdk.maui.FaceSdkMauiBridge";
-
     private static partial async Task<IDictionary<string, object?>> PlatformCallAsync(
         string method,
         IDictionary<string, object?>? args,
@@ -50,12 +48,10 @@ public static partial class IdentixiaFaceSdk
             ct.ThrowIfCancellationRequested();
             var context = Android.App.Application.Context
                 ?? throw new InvalidOperationException("Android Application.Context is null");
-            using var bridge = new Android.Runtime.AndroidJavaClass(BridgeClass);
             var argsJson = args == null || args.Count == 0
                 ? "{}"
                 : JsonSerializer.Serialize(args);
-            return bridge.CallStatic<string>("call", context, method, argsJson)
-                ?? "null";
+            return FaceSdkMauiBridge.Call(context, method, argsJson) ?? "null";
         }, ct);
 
     static IDictionary<string, object?> JsonElementToDictionary(JsonElement el)
