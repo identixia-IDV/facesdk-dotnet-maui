@@ -1,0 +1,2 @@
+-keep class com.identixia.facesdk.maui.FaceSdkMauiBridge { *; }
+-keep class com.identixia.facesdk.** { *; }
