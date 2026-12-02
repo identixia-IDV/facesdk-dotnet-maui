@@ -1,11 +1,11 @@
-# Identixia.FaceSdk 1.3.0-beta.3 (.NET MAUI)
+# Identixia.FaceSdk 1.3.0-beta.4 (.NET MAUI)
 
-Thin .NET MAUI bindings for **Identixia Face LX 1.3.0**. Same method surface as Flutter / React Native / Capacitor / Cordova (`IdentixiaFaceSdk.*`).
+Thin .NET MAUI bindings for **Identixia Face SDK 1.3.0**. Same method surface as Flutter / React Native / Capacitor / Cordova (`IdentixiaFaceSdk.*`).
 
 | | |
 | --- | --- |
 | NuGet id | `Identixia.FaceSdk` |
-| Version | **1.3.0-beta.3** |
+| Version | **1.3.0-beta.4** |
 | TFMs | `net8.0-android`, `net8.0-ios` |
 | Natives | Android `facesdk-engine` via Maven BOM · iOS `facesdk-ios` SPM |
 
@@ -49,7 +49,7 @@ Physical **arm64** device only.
 ## Integrate
 
 ```xml
-<PackageReference Include="Identixia.FaceSdk" Version="1.3.0-beta.3" />
+<PackageReference Include="Identixia.FaceSdk" Version="1.3.0-beta.4" />
 ```
 
 ```csharp
@@ -57,15 +57,15 @@ await IdentixiaFaceSdk.InitializeAsync(licenseKey: key);
 var status = await IdentixiaFaceSdk.GetStatusAsync();
 ```
 
-Default match threshold **0.80**, liveness **0.50** — same as native Face LX.
+Default match threshold **0.80**, liveness **0.50** — same as native Face SDK.
 
 ## Push
 
 ```bash
 git add .
-git commit -m "Face LX 1.3.0-beta.3 .NET MAUI thin bindings"
+git commit -m "Face SDK 1.3.0-beta.4 .NET MAUI thin bindings"
 git push origin main
-git tag v1.3.0-beta.3 && git push origin v1.3.0-beta.3
+git tag v1.3.0-beta.4 && git push origin v1.3.0-beta.4
 ```
 
 ## Demo

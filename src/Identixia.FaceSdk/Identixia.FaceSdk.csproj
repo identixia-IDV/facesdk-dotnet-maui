@@ -4,10 +4,10 @@
     <RootNamespace>Identixia.FaceSdk</RootNamespace>
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
-    <Version>1.3.0-beta.3</Version>
+    <Version>1.3.0-beta.4</Version>
     <Authors>Identixia</Authors>
     <PackageId>Identixia.FaceSdk</PackageId>
-    <Description>Face LX 1.3.0-beta.3 thin bindings for .NET MAUI (Maven bridge AAR + SPM iOS)</Description>
+    <Description>Face SDK 1.3.0-beta.4 thin bindings for .NET MAUI (Maven bridge AAR + SPM iOS)</Description>
     <CheckEolTargetFramework>false</CheckEolTargetFramework>
   </PropertyGroup>
   <ItemGroup Condition="$(TargetFramework.StartsWith('net8.0-android'))">

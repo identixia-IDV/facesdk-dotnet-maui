@@ -1,7 +1,7 @@
 namespace Identixia.FaceSdk;
 
 /// <summary>
-/// Face LX 1.3.0 façade — same entry points as Flutter / React Native / Capacitor / Cordova.
+/// Face SDK 1.3.0 façade — same entry points as Flutter / React Native / Capacitor / Cordova.
 /// </summary>
 public static partial class IdentixiaFaceSdk
 {

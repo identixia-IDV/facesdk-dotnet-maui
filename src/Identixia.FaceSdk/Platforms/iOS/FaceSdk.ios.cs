@@ -2,7 +2,7 @@
 namespace Identixia.FaceSdk;
 
 /// <summary>
-/// iOS partial for Face LX 1.3.0-beta.3 (thin binder).
+/// iOS partial for Face SDK 1.3.0-beta.4 (thin binder).
 /// Link SPM <c>IdentixiaFaceEngine</c> from facesdk-ios @ 1.3.0 into the MAUI iOS app,
 /// then add the Swift helper used by the Capacitor/RN packages
 /// (<c>IdentixiaFaceSdkEngine</c>) exposed to ObjC as <c>IdentixiaFaceSdkEngineMaui</c>.
