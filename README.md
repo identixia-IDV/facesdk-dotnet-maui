@@ -1,11 +1,11 @@
-# Identixia.FaceSdk 1.3.0-beta.8 (.NET MAUI)
+# Identixia.FaceSdk 1.3.0-beta.9 (.NET MAUI)
 
 Thin .NET MAUI bindings for **Identixia Face SDK 1.3.0**. Same method surface as Flutter / React Native / Capacitor / Cordova (`IdentixiaFaceSdk.*`).
 
 | | |
 | --- | --- |
 | NuGet id | `Identixia.FaceSdk` |
-| Version | **1.3.0-beta.8** |
+| Version | **1.3.0-beta.9** |
 | TFMs | `net8.0-android`, `net8.0-ios` |
 | Natives | Android `facesdk-engine` via Maven BOM · iOS `facesdk-ios` SPM |
 
@@ -49,7 +49,7 @@ Physical **arm64** device only.
 ## Integrate
 
 ```xml
-<PackageReference Include="Identixia.FaceSdk" Version="1.3.0-beta.8" />
+<PackageReference Include="Identixia.FaceSdk" Version="1.3.0-beta.9" />
 ```
 
 ```csharp
@@ -63,9 +63,9 @@ Default match threshold **0.80**, liveness **0.50** — same as native Face SDK.
 
 ```bash
 git add .
-git commit -m "Face SDK 1.3.0-beta.8 .NET MAUI thin bindings"
+git commit -m "Face SDK 1.3.0-beta.9 .NET MAUI thin bindings"
 git push origin main
-git tag v1.3.0-beta.8 && git push origin v1.3.0-beta.8
+git tag v1.3.0-beta.9 && git push origin v1.3.0-beta.9
 ```
 
 ## Demo
